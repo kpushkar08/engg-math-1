@@ -14,11 +14,10 @@ Textbook formulas are easy to read and hard to truly understand. Writing each al
 
 | # | Module | File | What's inside |
 |---|--------|------|---------------|
-| 1 | **Matrices & Linear Systems** | `matrices.c` | Matrix transpose, Gaussian elimination |
-| 2 | **Differential Calculus & Series** | `calculus_series.c` | Central difference derivative, Taylor series for $\sin x$ and $e^x$ |
-| 3 | **Root-Finding Methods** | `root_finding.c` | Bisection method, Newton-Raphson method |
-| 4 | **Ordinary Differential Equations** | `ode_solvers.c` | Euler's method, 4th-order Runge-Kutta (RK4) |
-
+| 1 | **Matrices & Linear Systems** | `01_matrices.c` | Matrix transpose, Gaussian elimination |
+| 2 | **Differential Calculus & Series** | `02_calculus_series.c` | Central difference derivative, Taylor series for $\sin x$ and $e^x$ |
+| 3 | **Root-Finding Methods** | `03_root_finding.c` | Bisection method, Newton-Raphson method |
+| 4 | **Ordinary Differential Equations** | `04_ode_solvers.c` | Euler's method, 4th-order Runge-Kutta (RK4) |
 ## 🔍 Method highlights
 
 - **Gaussian elimination**: solves $Ax = b$ by reducing to upper-triangular form, then back-substitution.
@@ -49,10 +48,11 @@ gcc ode_solvers.c -o ode_solvers -lm
 
 ```
 .
-├── matrices.c
-├── calculus_series.c
-├── root_finding.c
-├── ode_solvers.c
+├── 01_matrices.c         # Matrix transpose, Gaussian elimination
+├── 02_calculus_series.c  # Central difference, Taylor series (sin x, e^x)
+├── 03_root_finding.c     # Bisection, Newton-Raphson
+├── 04_ode_solvers.c      # Euler's method, RK4
+├── LICENSE
 └── README.md
 ```
 
