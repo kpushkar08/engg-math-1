@@ -3,7 +3,6 @@
 
 #define N 3
 
-
 void gaussian_elimination(double A[N][N], double b[N], double x[N]) {
     for (int i = 0; i < N; ++i) {
         int pivot = i;
